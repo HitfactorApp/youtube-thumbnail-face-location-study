@@ -1,5 +1,9 @@
 # Does Where the Face Sits on a Thumbnail Get More Views?, Replication Package
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24757998.svg)](https://doi.org/10.5281/zenodo.24757998)
+
+**Published study:** [https://hitfactorapp.com/labs/2026-thumbnail-face-location/](https://hitfactorapp.com/labs/2026-thumbnail-face-location/)
+
 A [Hitfactor Labs](https://hitfactorapp.com) study on whether a single thumbnail face's horizontal placement (left, center, or right of frame) correlates with more views, measured **within the same channel** so the result is not just "big channels frame faces differently."
 
 This repository is the public **replication package** for the study. It exists so anyone can audit the design, check that it was pre-registered before we looked at outcomes, and re-derive the published charts from the released aggregate tables and de-identified dataset.
