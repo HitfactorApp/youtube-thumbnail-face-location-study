@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this replication package or cite this study, please use the metadata below."
+type: dataset
+title: "Hitfactor Labs Study 004: Does Where the Face Sits on a Thumbnail Get More Views? (Replication Package)"
+authors:
+  - family-names: "Heisig"
+    given-names: "Matt"
+    affiliation: "Hitfactor"
+version: "004-v1.1-zenodo"
+date-released: "2026-12-02"
+doi: "10.5281/zenodo.24757998"
+license: CC-BY-4.0
+url: "https://hitfactorapp.com/labs/2026-thumbnail-face-location/"
+repository-code: "https://github.com/HitFactorApp/youtube-thumbnail-face-location-study"
+keywords:
+  - youtube
+  - youtube-analytics
+  - data-science
+  - open-science
+  - pre-registered-study
+  - hitfactor-labs
